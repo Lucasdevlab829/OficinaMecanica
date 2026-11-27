@@ -1,9 +1,8 @@
 # Oficina Mecânica
 
 ## Integrantes
-- [Nome 1]
-- [Nome 2]
-- [Nome 3]
+- Lucas Medeiros do Nascimento Costa - 2522719
+- João Vítor Neves Lopes - 2525426
 
 ## Telas
 | Tela | O que faz |
