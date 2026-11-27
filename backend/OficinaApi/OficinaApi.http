@@ -1,0 +1,45 @@
+@api = http://localhost:5080/api
+
+### Login (copie o token da resposta para a variável abaixo)
+POST {{api}}/auth/login
+Content-Type: application/json
+
+{ "login": "admin", "senha": "Admin@123" }
+
+@token = cole-o-token-aqui
+
+### Sem token: 401
+GET {{api}}/clientes
+
+### Listar: 200
+GET {{api}}/clientes
+Authorization: Bearer {{token}}
+
+### Dados inválidos: 400
+POST {{api}}/clientes
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "nome": "A", "cpf": "123", "telefone": "1", "email": "x" }
+
+### Cadastrar: 201 + Location
+POST {{api}}/clientes
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "nome": "Ana Lima", "cpf": "123.456.789-09", "telefone": "(11) 99999-0000", "email": "ana@email.com" }
+
+### Inexistente: 404
+GET {{api}}/clientes/999
+Authorization: Bearer {{token}}
+
+### Abrir ordem de serviço: 201
+POST {{api}}/ordens
+Authorization: Bearer {{token}}
+Content-Type: application/json
+
+{ "descricao": "Troca de bateria", "valorMaoDeObra": 50, "valorPecas": 400, "status": "Aberta", "veiculoId": 1 }
+
+### Relatório
+GET {{api}}/relatorios/faturamento?inicio=2026-11-01&fim=2026-11-30
+Authorization: Bearer {{token}}

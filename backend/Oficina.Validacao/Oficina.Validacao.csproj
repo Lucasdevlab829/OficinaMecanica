@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <PackageId>Oficina.Validacao</PackageId>
+    <Version>1.1.0</Version>
+    <Authors>Grupo Oficina</Authors>
+    <Description>Regras de validação do domínio de uma oficina mecânica.</Description>
+  </PropertyGroup>
+
+  <!-- A versão 1.0.0 não contém as novidades da 1.1.0 -->
+  <ItemGroup Condition="'$(Version)' == '1.0.0'">
+    <Compile Remove="Versao110/**/*.cs" />
+  </ItemGroup>
+
+</Project>

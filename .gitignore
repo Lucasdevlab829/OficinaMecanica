@@ -1,0 +1,12 @@
+bin/
+obj/
+.vs/
+*.user
+*.db
+*.db-shm
+*.db-wal
+node_modules/
+dist/
+.angular/
+# Os pacotes do feed local DEVEM ir para o repositório
+!backend/FeedNuGetLocal/*.nupkg

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Oficina.Validacao/Oficina.Validacao.csproj" />
+  <Project Path="Oficina.Validacao.Testes/Oficina.Validacao.Testes.csproj" />
+  <Project Path="OficinaApi/OficinaApi.csproj" />
+</Solution>
