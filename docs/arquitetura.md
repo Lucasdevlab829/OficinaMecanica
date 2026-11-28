@@ -82,6 +82,3 @@ No banco, o status é gravado como número inteiro; na API, ele trafega como tex
 | Persistência | EF Core | Dapper | EF Core oferece migrations e LINQ; Dapper dá mais controle do SQL, com mais código manual |
 
 Os dois frameworks principais também eram requisitos do enunciado.
-
-## Metodologia de trabalho
-[Descrevam como o grupo se organizou: divisão de tarefas, quadro utilizado, reuniões e entregas.]
